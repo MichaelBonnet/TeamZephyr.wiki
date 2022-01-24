@@ -13,4 +13,3 @@ Here you can find all the information regarding our project. Big thanks to Elbit
 
 
 # About
-to do
