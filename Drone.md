@@ -74,12 +74,3 @@ LEDs are helpful to gauge that an error is happening but don't tell what error i
 
 ### Logs
 We have not implemented the use of logs but ArduPilot does support them. You can learn more [here.](https://ardupilot.org/copter/docs/common-downloading-and-analyzing-data-logs-in-mission-planner.html)
-
-
-# FAQ
-- **What do I do if I crash?**  
-Crashing happens often, however we have noticed that it can be dangerous to fly directly after a crash. The most common occurance is a mistiming of the ESCs and has happened after every major crash. This is easy to tell because when armed your ESCs will randomly "stall". You will hear the whining of them go in and out randomly as the motors are spinning. **DO NOT FLY** if this is happening. Re-flash and recalibrate all of your sensors to fix this.
-- **Why ArduPilot?**  
-ArduPilot is completely Open Source and respected by many Aeronautical Engineers who tinker with vehicles. It is easy to use and well supported doucmentation making it a no brainer.
-- **What if a part breaks?**  
-Many parts are 3D printable on this drone making it very cost effective and fast to fix when a crash happens. 
