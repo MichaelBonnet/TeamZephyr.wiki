@@ -1,6 +1,6 @@
 Welcome to Team Zephyr's Wiki!
 
-Here you can find all the information regarding our project. Big thanks to Elbit Systems of America for sponsoring it.
+Here you can find all the information regarding our project.
 
 # Index
 * [Drone Wiki](https://github.com/MichaelBonnet/TeamZephyr/wiki/Drone)
