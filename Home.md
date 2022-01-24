@@ -7,7 +7,7 @@ Here you can find all the information regarding our project.
   * [Hardware Parts List](https://github.com/MichaelBonnet/TeamZephyr/wiki/Drone#hardware-parts-list)
   * [Software](https://github.com/MichaelBonnet/TeamZephyr/wiki/Drone#software)
   * [Flying](https://github.com/MichaelBonnet/TeamZephyr/wiki/Drone#flying)
-  * [FAQ](https://github.com/MichaelBonnet/TeamZephyr/wiki/Drone#faq)
+* [FAQ](https://github.com/MichaelBonnet/TeamZephyr/wiki/FAQ)
 * [Radio Wiki](https://github.com/MichaelBonnet/TeamZephyr/wiki/Radio)
 * [Exploit Wiki](https://github.com/MichaelBonnet/TeamZephyr/wiki/Exploit)
 
