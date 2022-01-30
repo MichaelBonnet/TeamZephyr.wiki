@@ -1,10 +1,10 @@
 The radios used in this project are 2 x [RFM95W LoRa Radio Transceivers](https://www.adafruit.com/product/3072) from Adafruit. These were chosen because of there low power consumption, long range capabilities, and heavily documented libraries. Both the payload and the base station have 1 x radio each.
 
 # Base Station
-The _current_ base station is a Raspberry Pi 3b+ running raspian lite. There are some future plans to convert the module to an Arduino for use on a Windows machine.
+The _current_ base station is a Raspberry Pi 3b+ running raspian lite. There are some future plans to convert the module to an Arduino for use on a Windows machine. The code for the base station is using Python 3.7.3
 
 # Payload
-Payload is a Raspberry Pi 4 running Kali Linux, powered by a Pisugar2 Plus 5000 maH Lithium Battery.
+Payload is a Raspberry Pi 4 running Kali Linux, powered by a Pisugar2 Plus 5000 maH Lithium Battery. The code for the payload is using Python 3.9.9
 
 
 # Communications Flow
