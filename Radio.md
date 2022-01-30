@@ -12,7 +12,6 @@ The current flow emulates a client server architecture with the payload being a 
 
 ### Base Station Example:
 ```
-pi@apt-node-1:~/TeamZephyr/radio $ python3 base.py 
 rfm9x initialized
 [BASE]: pythonn tests/test.1.py
 > cmd 'pythonn tests/test.1.py' error: Command 'pythonn tests/test.1.py' returned non-zero exit status 127.  2022-01-30 16:12:53.949045
@@ -25,8 +24,6 @@ rfm9x initialized
 
 ### Payload Example:
 ```
-──(kali㉿kali-rpi)-[~/Desktop/TeamZephyr/radio]
-└─$ sudo python3 payload.py
 rfm9x initialized
 /bin/sh: 1: pythonn: not found
 cmd 'pythonn tests/test.1.py' error: Command 'pythonn tests/test.1.py' returned non-zero exit status 127.  2022-01-30 16:12:53.949045
